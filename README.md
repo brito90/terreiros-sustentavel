@@ -19,26 +19,23 @@ Implementar sistema integrado de gestão ambiental em terreiros, promovendo sust
 - Estabelecer composteiras comunitárias para resíduos orgânicos
 - Implementar hortas agroecológicas para produção de alimentos
 - Capacitar agentes comunitários em práticas sustentáveis
-- Reduzir impacto ambiental do terreiro em 70%
 - Gerar renda através de venda de compostagem e produtos agroecológicos
 - Documentar sabedorias ancestrais sobre sustentabilidade
 
 ## 🔄 SISTEMA DE COMPOSTAGEM
 
 ### Modelo Implementado
-- **3 Composteiras de 500L** em formato piramidal
-- **Processo Aeróbio** com revolvimento mensal
-- **Tempo de Maturação**: 4-6 meses
-- **Rendimento**: 150kg composto/mês
-- **Custo por kg**: R$ 2,50 (vs R$ 8/kg comercial)
+- **3 Composteiras de 500L**
+- **Processo Aeróbio** com revolvimento semanal
+- **Tempo de Maturação**: 2-3 meses
 
-### Gestão de Resíduos
+### Gestão de Resíduos             ( A DEFINIR )
 - Resíduos Orgânicos: 60% → Compostagem
 - Papel/Papelão: 20% → Reciclagem
 - Plásticos: 15% → Coleta seletiva
 - Vidro/Metais: 5% → Coleta seletiva
 
-## 🌾 HORTA AGROECOLÓGICA
+## 🌾 HORTA AGROECOLÓGICA  ( A DEFINIR ) 
 
 ### Dimensões
 - **Área Total**: 200m²
@@ -53,7 +50,7 @@ Implementar sistema integrado de gestão ambiental em terreiros, promovendo sust
 - **Manjericão**: 15kg/mês
 - **Receita Mensal**: R$ 800-1.200
 
-## 💧 GESTÃO DE ÁGUA
+## 💧 GESTÃO DE ÁGUA   ( CONVERSAR COM ENGENHEIRO AGRONOMO ) !
 
 ### Coleta e Reuso
 - **Área de Captação**: 400m² (telhados)
@@ -61,12 +58,12 @@ Implementar sistema integrado de gestão ambiental em terreiros, promovendo sust
 - **Redução de Consumo**: 80%
 - **Autonomia**: 3-4 meses em seca
 
-### Biofiltragem
+### Biofiltragem                          ( CONVERSAR COM MAGO SOBRE A HORTA ) 
 - Sistema natural de filtragem
 - Plantas aquáticas para depuração
 - Reutilização em irrigação
 
-## 👥 CAPACITAÇÃO COMUNITÁRIA
+## 👥 CAPACITAÇÃO COMUNITÁRIA   ( APROVADO )    
 
 ### Eixos Formativos
 1. **Compostagem Comunitária** (20h)
