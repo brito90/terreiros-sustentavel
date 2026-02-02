@@ -187,6 +187,53 @@ Implementar sistema integrado de gestão ambiental em terreiros, promovendo sust
 |------|---------|-----------|
 | Preparação | 1-2 meses | Mobilização, capacitação inicial |
 | Implementação | 3-6 meses | Construção, plantio, começar produção |
+# 🧹 OSÉ ECOLÓGICO
+## TERREIROS SUSTENTÁVEL - PROGRAMA SOCIOAMBIENTAL INTEGRADO
+
+O **Osé Ecológico** é a nova frente de ação estratégica do Programa Terreiros Sustentável. Esta campanha foca na transformação do ritual de limpeza (Osé) em um ato de consciência ambiental plena, integrando o sagrado ao cuidado sistemático com o meio ambiente e a gestão de resíduos na região de Barra de Pojuca.
+
+---
+
+### 🎯 MÉTODOS DE INFLUÊNCIA E ENGAJAMENTO (COMO MOBILIZAR O TERREIRO)
+
+Para influenciar os membros do terreiro a organizarem o lixo e adotarem práticas sustentáveis, utilizaremos métodos baseados na **Ancestralidade e Exemplaridade**:
+
+1.  **O Sagrado na Matéria**: Ensinar que o descarte correto do lixo é uma extensão do respeito às folhas e aos elementos da natureza (Orixás). "Quem cuida da terra, cuida do axé".
+2.  **Gincana do Axé**: Divisão dos filhos da casa em equipes para a separação correta de resíduos orgânicos e recicláveis, com premiações simbólicas (mudas de plantas ou reconhecimento no mural).
+3.  **Liderança pelo Exemplo**: Workshops práticos liderados pelo Babalorixá/Iyalorixá, demonstrando que a limpeza ritual e a ambiental são indissociáveis.
+4.  **Círculos de Conversa (Xirê Ambiental)**: Momentos de escuta e fala sobre como o lixo impacta a saúde da comunidade e a beleza do espaço sagrado.
+
+---
+
+### 🌿 MODO DE EDUCAÇÃO AMBIENTAL E DICAS PRÁTICAS
+
+**Diretrizes de Educação Crítica:**
+*   **Gestão na Fonte**: Treinamento para que cada membro saiba identificar o que é compostável (sobras de comida, folhas rituais) e o que é reciclável.
+*   **Oficinas de Reuso**: Transformar garrafas e embalagens em vasos para a horta agroecológica do terreiro.
+*   **Sinalização Afetiva**: Placas com nomes em Yorubá e explicações sobre a importância ambiental de cada ponto de coleta.
+
+**Dicas de Ouro:**
+*   **Separação Imediata**: Tenha baldes coloridos na cozinha e nas áreas de ritos para evitar a mistura de resíduos.
+*   **Folha não é Lixo**: Restos de folhas rituais devem ir 100% para a compostagem, fechando o ciclo do axé.
+*   **Zero Descartáveis**: Substituir copos de plástico por canecas personalizadas do projeto terreiros-sustentavel.
+
+---
+
+### 🤝 PARTICIPAÇÕES E FIGURAS LOCAIS (BARRA DE POJUCA)
+
+A campanha conta com a força de quem já transforma a realidade local:
+
+*   **Líderes Comunitários de Barra de Pojuca**: Convite para figuras históricas da região que atuam na preservação ambiental e artesãos que trabalham com material reciclado.
+*   **Engenheiros Agrônomos e Gestores Ambientais**: Consultoria técnica para otimizar as 3 composteiras de 500L já previstas no projeto.
+*   **Coletivos de Limpeza de Praias**: Integração com grupos locais que realizam mutirões em Pojuca para troca de metodologias de coleta.
+*   **Profissionais de Saúde Pública**: Palestras sobre como a organização do lixo previne doenças na comunidade do entorno.
+
+---
+
+### 🚀 PRÓXIMOS PASSOS DA AÇÃO
+*   [ ] Lançamento oficial no próximo ciclo de festividades.
+*   [ ] Entrega do Kit de Separação (baldes e placas).
+*   [ ] Primeiro Mutirão de Osé Ecológico com participação de convidados externos.
 | Consolidação | 7-12 meses | Otimização, expansão, certificação |
 | Sustentabilidade | 12+ meses | Comercialização, parcerias, replicação |
 
@@ -197,6 +244,8 @@ Implementar sistema integrado de gestão ambiental em terreiros, promovendo sust
 - **Coordenador/a**: Núcleo de Sustentabilidade do Terreiro
 
 ---
+
+
 
 **Última atualização**: Janeiro 2026
 **Status**: Em implementação
