@@ -1,3 +1,4 @@
+250
 # 🌱 TERREIROS SUSTENTÁVEL - PROGRAMA SOCIOAMBIENTAL INTEGRADO
 
 
@@ -190,7 +191,51 @@ Implementar sistema integrado de gestão ambiental em terreiros, promovendo sust
 # 🧹 OSÉ ECOLÓGICO
 ## TERREIROS SUSTENTÁVEL - PROGRAMA SOCIOAMBIENTAL INTEGRADO
 
-O **Osé Ecológico** é a nova frente de ação estratégica do Programa Terreiros Sustentável. Esta campanha foca na transformação do ritual de limpeza (Osé) em um ato de consciência ambiental plena, integrando o sagrado ao cuidado sistemático com o meio ambiente e a gestão de resíduos na região de Barra de Pojuca.
+O **Osé Ecológico** é a nova frente de ação estratégica do Programa Terreiros Sustentável. Esta campanha foca na transformação do ritual de limpeza (Osé) em um ato de consciência ambiental plena, integrando o sagrado ao cuidado 
+## 📝 JUSTIFICATIVA
+
+A implementação do projeto **Terreiros Sustentável** e da campanha **Osé Ecológico** justifica-se pela necessidade urgente de integrar a preservação ambiental aos espaços de matriz africana, reconhecendo-os como territórios tradicionais de cuidado com a natureza. Diversos estudos e relatos demonstram que espaços com ancestralidade africana mantiveram histórias de resistência ambiental por séculos.
+
+### Contexto Socioambiental de Barra de Pojuca
+
+Em Barra de Pojuca, a pressão urbana e o descarte inadequado de resíduos ameaçam o equilíbrio dos ecossistemas locais. A região enfrenta:
+
+- **Dispersão de Resíduos**: Acumulação de lixo em áreas próximas a terreiros, comprometendo a saúde ambiental e ritual.
+- **Poluição Hídrica**: Contaminação de fontes de água utilizadas em práticas ancestrais.
+- **Erosão Biológica**: Destruição de espaços para plántulas medicinais e rituais utilizadas pelas religiões de matriz africana.
+
+### Fundamentos da Justificativa
+
+Este programa busca realizar quatro objetivos estratégicos:
+
+1.  **Valorização da Ancestralidade**: Reafirmar que a ecologia é intrínseca às religiões de matriz africana, onde a natureza é a própria divindade. Ao reconnectar práticas ancestrais com ações ambientais contemporâneas, consolidamos a importância do terreiro como centro de saber ambiental.
+
+2.  **Mitigação de Impacto**: Reduzir a carga de resíduos enviados a aterros sanitários através da compostagem de 60% do material orgânico produzido no terreiro. Isso gera beneficio tanto para a comunidade quanto para o planeta, reduzindo emissões de metano e promovendo ciclos de nutrição natural.
+
+3.  **Soberania e Segurança**: Promover a autonomia comunitária através da produção própria de alimentos livres de agrotóxicos e da gestão eficiente da água. Terreiros que gerem suas próprias refeições rituais e medicinais têm garantida a integridade de seus espaços sagrados.
+
+4.  **Justiça Ambiental**: Capacitar a comunidade para enfrentar o racismo ambiental, transformando o terreiro em um polo tecnológico e educacional de vanguarda. Comunidades historicamente marginalizadas possuem direito à tecnologia sustentável e ao conhecimento ambiental de ponta.
+
+### Impactos Esperados
+
+**Para o Terreiro Ojisé Olodumare:**
+- Autossuficiência alimentar com colheitas diárias.
+- Redução de 70% nos custos de resgate de água.
+- Certificação como terreiro sustentável em rede nacional.
+- Fonte de renda complementar através da venda de composto e produtos.
+
+**Para a Comunidade de Barra de Pojuca:**
+- Modelo replicável em outros terreiros e espaços comunitários.
+- Educação ambiental crítica para +200 pessoas nos primeiros 12 meses.
+- Gerador de empregos verdes em coleta, processamento e venda.
+- Transformação da narrativa de terreiros como espaços descuidados para centros de inovação socioambiental.
+
+### Relvância Institucional
+
+O terreiro Ojisé Olodumare, fundado em [DATA], possui histórico de ações comunitárias e está posicionado como liderança natural para um projeto dessa magnitude. Sua localização em Barra de Pojuca oferece oportunidade única de integração com iniciativas municipais já em curso.
+
+
+sistemático com o meio ambiente e a gestão de resíduos na região de Barra de Pojuca.
 
 ---
 
