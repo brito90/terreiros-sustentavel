@@ -1,14 +1,9 @@
 # 🌱 TERREIROS SUSTENTÁVEL - PROGRAMA SOCIOAMBIENTAL INTEGRADO
 
-## 🏛️ RESUMO EXECUTIVO
-
-**Programa de Educação Ambiental, Compostagem e Gestão Sustentável**
-
-Projeto integrado para implementação de práticas sustentáveis e circulares em terreiros afro-brasileiros, focando em gestão de resíduos, compostagem comunitária, agroecologia e educação ambiental emancipatória.
 
 ## 🌍 VISÃO
 
-Transformar terreiros em centros de inovação socioambiental, demostrando modelos de economia circular que respeitam ancestralidade africana e promovem autossuficiência comunitária.
+Transformar o terreiro Ojisé Olodumare em centro de inovação socioambiental, demostrando modelos de economia circular que respeitam ancestralidade africana e promovem autossuficiência comunitária.
 
 ## 🎯 OBJETIVOS
 
