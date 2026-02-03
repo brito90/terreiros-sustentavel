@@ -257,6 +257,8 @@ Para influenciar os membros do terreiro a organizarem o lixo e adotarem prática
 *   **Oficinas de Reuso**: Transformar garrafas e embalagens em vasos para a horta agroecológica do terreiro.
 *   **Sinalização Afetiva**: Placas com nomes em Yorubá e explicações sobre a importância ambiental de cada ponto de coleta.
 
+*   *   **Formação em Cidadania Ambiental**: Compreensão pela comunidade das relações de processos de desenvolvimento com as mudanças climáticas, produção de lixo, implicações na saúde e no enfrentamento dessas questões.
+
 **Dicas de Ouro:**
 *   **Separação Imediata**: Tenha baldes coloridos na cozinha e nas áreas de ritos para evitar a mistura de resíduos.
 *   **Folha não é Lixo**: Restos de folhas rituais devem ir 100% para a compostagem, fechando o ciclo do axé.
