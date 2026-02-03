@@ -237,6 +237,145 @@ O terreiro Ojisé Olodumare, fundado em [DATA], possui histórico de ações com
 
 sistemático com o meio ambiente e a gestão de resíduos na região de Barra de Pojuca.
 
+### 🔗 INTERCULTURALIDADE: TECENDO DIÁLOGOS ENTRE SABERES
+
+#### **Base Conceitual: Decolonialidade do Saber e do Ser**
+
+A interculturalidade não se resume à simples "convivência" entre grupos distintos. Ela representa um processo profundo de reconhecimento, respeito mútuo e construção conjunta de conhecimento que desafia as hierarquias ocidentais de saber. No contexto do **Terreiros Sustentável**, a interculturalidade se desdobra em três dimensoes fundamentais:
+
+##### **1. Comunidade do Terreiro (Saber Ancestral Africano)**
+
+*Episteme da Integralidade Sagrada e Ambiental*
+
+O terreiro Ojísé Olodumare não é apenas um espaço de prática ritual, mas um território de saber onde a ecologia, a espiritualidade e a soberania comunitária formam uma unidade inseparável. O saber ancestral africano (em especial iorubá) compreende:
+
+- **Cosmologia Sistêmica**: Cada orixá representa não apenas entidades espirituais, mas ciclos ecológicos. Iemanjá = ciclos hídricos; Xangô = ciclos climáticos; Oxum = solo fertil; Orunmilá = sabedoria cumulativa do território.
+- **Princípio de Reciprocidade Cíclica**: A natureza funciona em ciclos que exigem devolução simétrica. A compostagem, neste sentido, é uma "oferta ao Axé da terra" (Aiyê), fechando ciclos de morte e regeneração.
+- **Gestão Territorial Feminista**: Lideranças femininas (Iyalorişás, senhoras da casa) têm sistemas próprios de governança ambiental baseados em cuidado e abundância, não em dominação.
+
+##### **2. Comunidade Ribeirinha (Saber Ecológico Adaptativo)**
+
+*Episteme da Resiliência Hídrica e Territorial*
+
+Barra de Pojuca, por sua localização em zona de transição entre ecossistemas terrestres e aquáticos, abriga comunidades ribeirinhas com conhecimento prático refinado sobre ciclos hidrológicos, espécies de água doce e resiliência climática. Este saber inclui:
+
+- **Leitura Fenológica da Água**: Calendários ancestrais que predizem períodos de seca/chuva com precisão que supera modelos meteorológicos convencionais.
+- **Agrobiodiversidade Ribeirinha**: Cultivo de plantas adaptadas a alagamentos periódicos, criação de peixes em sistemas de baixo impacto, gestão de mananciais.
+- **Manejo Comunitário de Recursos Hídricos**: Sistemas de barragens comunitárias, açudes compartilhados e acesso igualitário que contrastam com privatização da água.
+- **Tecnologias de Baixa Pegada**: Uso de biofiltragem natural, plantas aquáticas para descontaminação, e engenharia holística que não violenta ecossistemas.
+
+##### **3. Instituto de Biologia (Saber Científico Decolonial)**
+
+*Episteme da Mensuração Ecológica e Validação Integrada*
+
+A participação de institutos de pesquisa não deve ser uma imposição de "verdade científica" ocidental, mas um **diálogo de saberes** onde o método científico serve como ferramenta complementar:
+
+- **Validação Bidirecional**: Análises de solo não substituem o conhecimento ritual sobre fertilidade; antes, complementam-no. Medições de carbono não "provam" que compostagem está certa; demonstram quantificação de um processo já conhecido ancestralmente.
+- **Pesquisa Participativa Igualitária**: Comunidades definem perguntas de pesquisa, não apenas recebem resultados. Estudantes de biologia aprendem mais observando composteiras funcionando há 200 anos do que em laboratórios.
+- **Documentação Contra-Hegemônica**: Publicações científicas e registros do projeto não podem ser apropriação intelectual. Conhecimentos ancestrais devem ser registrados em nomes e linguagens comunitárias, com beneficiários diretos sendo os terreiros.
+- **Tecnologia a Serviço, Não em Dominação**: Sensores IoT, inteligência artificial para predição de rendimento e drones para mapeamento servem as comunidades, não substituem monitoramento humano ou decisões tomadas em roda.
+
+---
+
+#### **Mecanismos de Encontro Intercultural**
+
+##### **A. Círculos de Saberes (Roda de Conversas Estruturadas)**
+
+Encontros trimestrais onde:
+
+1. **Iyalorixás/Babalorixás** trazem interpretações das mudanças observadas em 30+ anos de terreiro
+2. **Mestres/Mestras Ribeirinhas** relatam alterações em ciclos de água, migração de peixes, fenômenos climáticos
+3. **Pesquisadores/as** apresentam dados qualitativos e quantitativos em linguagem acessível
+4. **Resultado**: Diagnóstico coletivo que alimenta próximos passos do projeto
+
+**Formato Sagrado**: Círculos sempre iniciam com oração/invocação respeitando cosmologia iorubá; dados científicos são compartilhados respeitando ritmo de fala ritual.
+
+##### **B. Laboratório Vivo (Aprendizado Experiencial Integrado)**
+
+As 3 composteiras de 500L funcionam como **espaço pedagógico de convergência**:
+
+- **Semana 1-4**: Comunidade terreiro orienta processo, ensina relações compostagem-Axé
+- **Semana 5-8**: Pesquisadores fazem coletas, análises microbiológicas, documentam biodiversidade
+- **Semana 9-12**: Ribeirinhos apresentam como composto será usado em sistema de irrigação integrado
+- **Resultado**: Conhecimento não fragmentado em disciplinas, mas holístico
+
+##### **C. Calendário Ritual-Científico Sincronizado**
+
+- **Festas de Orixá** → Coleta de dados sobre comportamentos comunitários
+- **Ciclos de Colheita Agrícola** → Monitoramento agroecológico conjugado
+- **Períodos Hidrológicos Críticos** → Pesquisa intensiva sobre resiliência hídrica
+- **Publicações Científicas** → Sempre autorizadas pela comunidade, com benefícios revertendo localmente
+
+---
+
+#### **Conflitos Potenciais e Mediações Estruturadas**
+
+##### **Conflito 1: Apropriação Intelectual vs. Reconhecimento**
+
+**Risco**: Pesquisadores publicam descobertas como originais, ocultando origem em saber ancestral.
+
+**Mediação Estruturada**:
+- Assinatura de **Protocolo de Consulta Prévia** com terreiro e comunidades ribeirinhas antes de qualquer publicação
+- **Co-autoria obrigatória** entre pesquisadores e líderes comunitários em publicações
+- **Registro de conhecimento tradicional** em bancos de dados que garantem propriedade comunitária (modelo WIPO - World Intellectual Property Organization)
+
+##### **Conflito 2: Ritmo de Pesquisa vs. Ciclo Territorial**
+
+**Risco**: Cronogramas acadêmicos (semestral) não respeitam ciclos sazonais de 18 meses do terreiro.
+
+**Mediação Estruturada**:
+- **Calendário compartilhado** definido no início de cada ano, com prazos negociados
+- **Flexibilidade metodológica**: Se colheita de folhas rituais acontece em janeiro, coletas científicas adaptam-se, não o contrário
+- **Comunicação contínua** via WhatsApp/email com lideranças, não apenas em reuniões formais
+
+##### **Conflito 3: Linguagem Técnica vs. Acessibilidade**
+
+**Risco**: Relatórios científicos em português técnico não servem para educação comunitária.
+
+**Mediação Estruturada**:
+- **Produção de 2 versões** de relatórios: uma científica (para pares) e outra em linguagem simples com ilustrações
+- **Oficinas periódicas** onde pesquisadores explicam conceitos em diálogo aberto (não palestra unidirecional)
+- **Registro audiovisual** em vídeos curtos (TikTok, YouTube) para disseminação comunitária
+
+---
+
+#### **Resultados e Impactos da Interculturalidade**
+
+##### **Para o Terreiro Ojísé Olodumare**
+- **Valorização de Saber Ancestral**: Pesquisa científica não como "validação", mas como **documentação de conhecimento já existente**
+- **Soberania Territorial**: Comunidade define agenda, pesquisadores executam sob consentimento informado
+- **Renda e Acésso**: Benéficios financeiros (créditos de carbono, venda de composto, consultoria) revertem 80% ao terreiro
+
+##### **Para Comunidades Ribeirinhas**
+- **Reconhecimento de Expertise**: Sabedoria hidráulica ancestral ganha visibilidade em publicações científicas
+- **Fortalecimento Territorial**: Documentação coletiva reforça direitos sobre território e recursos hífricos
+- **Transferência Tecnológica Apropriada**: Sistemas IoT e sensores servem comunidade, não corporações extrativistas
+
+##### **Para Instituto de Biologia**
+- **Pesquisa Relevante Socialmente**: Paísas anglo-saxões exigem "Research with impact" - este projeto demonstra ciência a serviço de justiça ambiental
+- **Formação Profissional Humanista**: Estudantes desenvolvem humildade epistemológica, aprendendo que ciência não é monocultural
+- **Publicações de Alto Impacto**: Artigos sobre "Interculturalidade em Agroecologia" ou "Epistemologias Pluráis em Clima" são cada vez mais buscadas por revisão de pares internacional
+
+---
+
+#### **Governança Compartilhada do Projeto**
+
+**Conselho Deliberativo Tripartite** (reuniões mensais):
+
+| Setor | Representantes | Poder de Decisão |
+|-------|---|---|
+| **Terreiro** | 2 Iyalorixás + 1 membro conselho ancião | Veto sobre publicações; aprova metodologias |
+| **Ribeirinhos** | 2 mestres/mestras + 1 jovem lïdere | Define caléndario; co-produz relatórios |
+| **Instituto** | 1 pesquisador sênior + 1 facilitador de diálogo + 1 estudante | Executa pesquisa sob orientação comunitária |
+
+**Distribuição de Benefícios (modelo de partilha de custos-benefícios)**:
+- **Terreiro**: 40% de receitas (venda de composto, créditos de carbono)
+- **Comunidade Ribeirinha**: 30% (produtos de cultivo integrado, consultorias)
+- **Instituto de Biologia**: 20% (financiamento de pesquisa, bolsas para estudantes)
+- **Fundo Comunitário** (para educação ambiental crítica em escolas): 10%
+
+
+
 ---
 
 ### 🎯 MÉTODOS DE INFLUÊNCIA E ENGAJAMENTO (COMO MOBILIZAR O TERREIRO)
